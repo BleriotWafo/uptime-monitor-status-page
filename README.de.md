@@ -256,4 +256,4 @@ Portfolio-Projekt zur Demonstration von Full-Stack- und DevOps-Kenntnissen.
 
 ## Lizenz
 
-MIT License
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).

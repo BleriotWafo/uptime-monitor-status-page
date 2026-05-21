@@ -254,4 +254,4 @@ Projet portfolio pour démontrer des compétences en développement full-stack e
 
 ## Licence
 
-MIT License
+Ce projet est publié sous la [licence MIT](LICENSE).
