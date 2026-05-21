@@ -1,0 +1,31 @@
+{
+  "name": "uptime-monitor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for the Uptime Monitor & Status Page project",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "uptime",
+    "monitoring",
+    "status-page",
+    "devops",
+    "express"
+  ],
+  "author": "Bleriot Wafo",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.16.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
